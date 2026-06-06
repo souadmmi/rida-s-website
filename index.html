@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Votre Agence — Croissance des cabinets d'administration de biens</title>
-<meta name="description" content="Aidez votre cabinet de gestion locative et de syndic à grandir sans embaucher. Automatisation des relances, du quittancement, du reporting et des AG — à côté de vos logiciels métier.">
+<title>Rida, Automatisation des cabinets d'administration de biens</title>
+<meta name="description" content="Spécialiste de l'automatisation des cabinets d'administration de biens : vos relances, votre quittancement, votre reporting et vos AG tournent tout seuls, à côté de vos logiciels métier, jamais à leur place.">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,300&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -101,7 +101,7 @@ section{position:relative;padding:clamp(90px,12vw,160px) 44px}
 .rv.on{opacity:1;transform:none}
 .rv.dl1{transition-delay:.1s}.rv.dl2{transition-delay:.2s}.rv.dl3{transition-delay:.3s}.rv.dl4{transition-delay:.4s}
 
-/* ===================== HERO — LA SOIE ===================== */
+/* ===================== HERO, LA SOIE ===================== */
 .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:120px 44px 90px;position:relative;overflow:hidden;background:var(--paper)}
 .hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;
   -webkit-mask-image:linear-gradient(to bottom,black 82%,transparent 100%);
@@ -144,13 +144,11 @@ section{position:relative;padding:clamp(90px,12vw,160px) 44px}
 .tape span::after{content:"✦";color:var(--od);letter-spacing:0}
 @keyframes slide{to{transform:translateX(-50%)}}
 
-/* ===================== LEVIERS — SCROLLYTELLING ===================== */
+/* ===================== LEVIERS · SCROLLYTELLING (desktop) ===================== */
 .exm{font-family:'Roboto Mono',monospace;font-size:11.5px;line-height:1.8;color:var(--vl);padding-left:14px;border-left:1.5px solid var(--p)}
 .exm b{color:var(--od);font-weight:500}
 .scrolly{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,90px);margin-top:clamp(30px,4vw,50px)}
-@media(max-width:880px){.scrolly{grid-template-columns:1fr}}
 .sticky-side{position:sticky;top:0;height:100svh;align-self:start;display:flex;flex-direction:column;justify-content:center}
-@media(max-width:880px){.sticky-side{display:none}}
 .sticky-side .sk{font-family:'Roboto Mono',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--od);transition:opacity .4s}
 .bignum-stack{position:relative;height:clamp(120px,15vw,200px);margin:10px 0}
 .bignum{
@@ -163,16 +161,55 @@ section{position:relative;padding:clamp(90px,12vw,160px) 44px}
 .bignum:nth-child(even){background:var(--conic);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 .sticky-side .slab{font-size:11px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);line-height:2;min-height:48px;transition:opacity .4s}
 .story-side{display:grid;gap:clamp(140px,22vw,260px);padding:22vh 0 34vh}
-@media(max-width:880px){.story-side{padding:0;gap:70px}}
 .sblock .meta{font-family:'Roboto Mono',monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--od);margin-bottom:14px}
 .sblock h3{font-family:'Bebas Neue',sans-serif;font-size:clamp(28px,3.4vw,44px);font-weight:400;line-height:1;margin-bottom:14px}
 .sblock p{font-weight:300;color:var(--ink-soft);max-width:50ch}
 .sblock .exm{margin-top:18px}
-.sblock .mnum{display:none;font-family:'Bebas Neue',sans-serif;font-size:70px;line-height:.9;background:var(--conic);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:8px}
-@media(max-width:880px){.sblock .mnum{display:block}}
+@media(max-width:880px){.scrolly{display:none}}
 
-/* ===================== MÉTHODE — PLAN DE DÉPLOIEMENT ===================== */
-.methode{background:linear-gradient(180deg,var(--paper),#F6F1F8 160%)}
+/* ===================== LEVIERS · TIMELINE DÉGRADÉE (mobile) ===================== */
+.route{position:relative;display:grid;gap:clamp(64px,9vw,110px);margin-top:clamp(50px,7vw,80px);padding:24px 0 24px clamp(46px,7vw,90px)}
+@media(min-width:881px){.route{display:none}}
+.route svg.spine{position:absolute;left:0;top:0;height:100%;width:60px;overflow:visible}
+.route .sp-bg{fill:none;stroke:var(--hair);stroke-width:1.5}
+.route .sp-fg{fill:none;stroke:url(#groute);stroke-width:3;stroke-linecap:round}
+.rstop{position:relative;max-width:680px}
+.rstop .dot{
+  position:absolute;left:calc(-1*clamp(46px,7vw,90px) + 23px);top:6px;
+  width:17px;height:17px;border-radius:50%;background:var(--paper);
+  border:1.5px solid var(--hair);transition:background .5s,border-color .5s,box-shadow .5s;
+}
+.rstop.passed .dot{background:var(--od);border-color:var(--od);box-shadow:0 0 0 6px rgba(245,158,81,.18)}
+.rstop .meta{font-family:'Roboto Mono',monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--od);margin-bottom:12px}
+.rstop h3{font-family:'Bebas Neue',sans-serif;font-size:clamp(26px,3.6vw,46px);font-weight:400;line-height:1;margin-bottom:14px;opacity:.25;transform:translateX(-12px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rstop.passed h3{opacity:1;transform:none}
+.rstop p{font-weight:300;color:var(--ink-soft);max-width:54ch;opacity:.35;transition:opacity .7s var(--ease) .1s}
+.rstop.passed p{opacity:1}
+.rstop .exm{margin-top:16px;opacity:0;transform:translateY(8px);transition:opacity .7s var(--ease) .2s,transform .7s var(--ease) .2s}
+.rstop.passed .exm{opacity:1;transform:none}
+.rstop .stat{
+  margin-top:18px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;
+  opacity:0;transform:translateX(-14px);transition:opacity .7s var(--ease) .25s,transform .7s var(--ease) .25s;
+}
+.rstop.passed .stat{opacity:1;transform:none}
+.rstop .stat b{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(28px,3.4vw,40px);line-height:.9;background:var(--conic);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;white-space:nowrap}
+.rstop .stat span{font-size:10px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);line-height:1.8}
+@media(max-width:640px){
+  .route{padding-left:40px;gap:56px}
+  .rstop .dot{left:calc(-40px + 20px);width:14px;height:14px}
+  .route svg.spine{width:52px}
+}
+
+/* ===================== MÉTHODE · PLAN DE DÉPLOIEMENT ===================== */
+.methode{background:linear-gradient(165deg,var(--vn) 0%,var(--v) 55%,#4B1168 120%);color:#fff}
+.methode .shead{border-bottom-color:rgba(248,210,153,.22)}
+.methode .shead .tag{color:rgba(255,255,255,.55)}
+.methode .shead .tag b{color:var(--o)}
+.methode .stitle{color:#fff}
+.methode .stitle .dim{opacity:.38}
+.methode .g-detail p{color:rgba(255,255,255,.72)}
+.methode .g-detail .dk{color:var(--p)}
+.methode .gantt{border-color:rgba(248,210,153,.25);box-shadow:0 36px 80px rgba(16,0,26,.45)}
 .price{font-family:'Roboto Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
 .price b{color:var(--od);font-weight:500;font-size:13px}
 .gantt{margin-top:clamp(44px,6vw,66px);border:1px solid var(--hair);border-radius:24px;overflow:hidden;background:#fff}
@@ -226,8 +263,8 @@ section{position:relative;padding:clamp(90px,12vw,160px) 44px}
   .g-foot{flex-direction:column;gap:8px}
 }
 
-/* ===================== POUR QUI — LE SPECTRE ===================== */
-.spectre{margin-top:clamp(60px,8vw,90px);position:relative;padding-bottom:30px}
+/* ===================== POUR QUI, LE SPECTRE ===================== */
+.spectre{margin-top:clamp(130px,14vw,170px);position:relative;padding-bottom:30px}
 .sp-axis{position:relative;height:8px;border-radius:99px;background:linear-gradient(90deg,#EAE4ED,var(--hair) 30%,var(--hair) 70%,#E4DCE8)}
 .sp-zone{
   position:absolute;top:-5px;height:18px;border-radius:99px;left:1%;width:65%;
@@ -275,7 +312,7 @@ section{position:relative;padding:clamp(90px,12vw,160px) 44px}
   .sp-bracket span{font-size:8px;white-space:normal;text-align:center;max-width:200px;line-height:1.6}
   .sp-mark h3{font-size:15px}
   .sp-mark .ico i{transform:scale(.8);transform-origin:bottom}
-  .spectre{margin-top:100px}
+  .spectre{margin-top:160px}
 }
 
 /* ===================== À PROPOS ===================== */
@@ -312,7 +349,7 @@ section{position:relative;padding:clamp(90px,12vw,160px) 44px}
   border-bottom:1px solid rgba(248,210,153,.14);
   font-weight:300;color:rgba(255,255,255,.7);font-size:.95rem;
 }
-.contact .promesses li::before{content:"—";color:var(--o);font-family:'Roboto Mono',monospace;font-size:11px}
+.contact .promesses li::before{content:"·";color:var(--o);font-family:'Roboto Mono',monospace;font-size:11px}
 .f-field{position:relative;margin-bottom:34px}
 .f-field input,.f-field textarea{
   width:100%;background:transparent;border:none;border-bottom:1px solid rgba(248,210,153,.25);
@@ -365,13 +402,13 @@ footer .right{text-align:right}
 <div class="cur-ring" id="cr"></div>
 
 <nav class="nav">
-  <a class="logo" href="#">VOTRE<i>·AGENCE</i></a>
+  <a class="logo" href="#">RIDA<i>·</i></a>
   <div class="links">
     <a class="lk" href="#leviers">Leviers</a>
     <a class="lk" href="#methode">Méthode</a>
     <a class="lk" href="#cible">Pour qui</a>
     <a class="lk" href="#apropos">À propos</a>
-    <a class="lk cta" href="#contact">Diagnostic — gratuit</a>
+    <a class="lk cta" href="#contact">Diagnostic gratuit</a>
   </div>
   <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
 </nav>
@@ -382,7 +419,7 @@ footer .right{text-align:right}
   <a href="#cible"><i>03</i>Pour qui</a>
   <a href="#apropos"><i>04</i>À propos</a>
   <a href="#contact" class="mcta"><i>05</i>Diagnostic gratuit</a>
-  <div class="mfoot">Votre·Agence — Administration de biens<br>Gestion locative & syndic · France</div>
+  <div class="mfoot">Rida · Spécialiste de l'automatisation<br>Administration de biens · Gestion locative & syndic · France</div>
 </div>
 
 <!-- ===================== HERO ===================== -->
@@ -402,7 +439,7 @@ footer .right{text-align:right}
     <span class="zero">6–10 h</span>
     libérées par gestionnaire<br>chaque semaine
   </div>
-  <div class="corner bl"><b>Votre·Agence</b> — Administration de biens<br>Gestion locative & syndic · France</div>
+  <div class="corner bl"><b>Rida</b> · Spécialiste de l'automatisation<br>Administration de biens · Gestion locative & syndic · France</div>
   <div class="corner br">Compatible ICS · Septeo · Even · LSC<br>À côté de vos logiciels, jamais à leur place</div>
 </header>
 
@@ -416,11 +453,11 @@ footer .right{text-align:right}
 <section id="leviers">
   <div class="wrap">
     <div class="shead rv">
-      <span class="tag"><b>01</b> — Ce que j'apporte</span>
+      <span class="tag"><b>01</b> · Ce que j'apporte</span>
       <span class="tag">L'automatisation est le moyen. La croissance est le sujet.</span>
     </div>
     <h2 class="stitle rv">Quatre leviers.<br><span class="dim">Un cabinet qui respire.</span></h2>
-    <p class="lead rv dl1" style="margin-top:24px">Je n'installe pas « de l'intelligence artificielle ». Je libère du temps de gestionnaire, j'accélère vos encaissements, je retiens vos propriétaires et je verrouille vos échéances — avec des processus sur mesure qui travaillent à côté de votre logiciel métier.</p>
+    <p class="lead rv dl1" style="margin-top:24px">Je n'installe pas « de l'intelligence artificielle ». Vos gestionnaires retrouvent 6 à 10 heures par semaine, vos impayés sont relancés dès J+3, vos propriétaires reçoivent leur reporting sans qu'on y pense, vos échéances sont verrouillées, par des processus sur mesure qui travaillent à côté de votre logiciel métier.</p>
 
     <div class="scrolly">
       <div class="sticky-side">
@@ -435,33 +472,74 @@ footer .right{text-align:right}
       </div>
       <div class="story-side" id="story">
         <div class="sblock" data-k="Levier 01 · Croissance" data-l="libérées par gestionnaire&lt;br&gt;chaque semaine · ≈ 1 poste évité">
-          <div class="mnum">6–10 h</div>
           <div class="meta">Levier 01 · Croissance</div>
           <h3>Absorber plus de mandats sans recruter</h3>
-          <p>Un gestionnaire libéré de 6 à 10 heures par semaine suit davantage de lots, mieux. À l'échelle du cabinet, c'est un recrutement évité ou retardé — 45 à 55 k€ par an.</p>
-          <div class="exm"><b>Exemple —</b> comptes-rendus de gestion générés automatiquement chaque mois, prêts à relire et envoyer.</div>
+          <p>Un gestionnaire libéré de 6 à 10 heures par semaine suit davantage de lots, mieux. À l'échelle du cabinet, c'est un recrutement évité ou retardé : 45 à 55 k€ par an.</p>
+          <!-- <div class="exm"><b>Exemple :</b> comptes-rendus de gestion générés automatiquement chaque mois, prêts à relire et envoyer.</div> -->
         </div>
         <div class="sblock" data-k="Levier 02 · Recouvrement" data-l="première relance d'impayé&lt;br&gt;au lieu de J+30">
-          <div class="mnum">J+3</div>
           <div class="meta">Levier 02 · Recouvrement</div>
           <h3>Encaisser les impayés plus vite</h3>
-          <p>Une relance qui part à J+3 plutôt qu'à J+30 change radicalement le taux de recouvrement amiable — sans mobiliser une seule heure de vos équipes.</p>
-          <div class="exm"><b>Exemple —</b> séquence graduée courriel → SMS → courrier, déclenchée et suivie automatiquement.</div>
+          <p>Une relance qui part à J+3 plutôt qu'à J+30 change radicalement le taux de recouvrement amiable, sans mobiliser une seule heure de vos équipes.</p>
+          <!-- <div class="exm"><b>Exemple :</b> séquence graduée courriel → SMS → courrier, déclenchée et suivie automatiquement.</div> -->
         </div>
         <div class="sblock" data-k="Levier 03 · Fidélisation" data-l="de revenus futurs préservés&lt;br&gt;par mandat fidélisé">
-          <div class="mnum">5–15 k€</div>
           <div class="meta">Levier 03 · Fidélisation</div>
           <h3>Retenir vos propriétaires-bailleurs</h3>
           <p>Un reporting régulier et impeccable est la première raison de rester. Un mandat perdu, c'est 5 à 15 k€ de revenus futurs envolés.</p>
-          <div class="exm"><b>Exemple —</b> point mensuel automatisé par propriétaire : loyers encaissés, travaux, échéances à venir.</div>
+          <!-- <div class="exm"><b>Exemple :</b> point mensuel automatisé par propriétaire : loyers encaissés, travaux, échéances à venir.</div> -->
         </div>
         <div class="sblock" data-k="Levier 04 · Conformité" data-l="oubli d'échéance&lt;br&gt;mandats · diagnostics · ALUR">
-          <div class="mnum">0</div>
           <div class="meta">Levier 04 · Conformité</div>
           <h3>Ne plus jamais rater une échéance</h3>
           <p>Fins de mandats, diagnostics, obligations ALUR : tout est surveillé en continu, rien ne repose sur la mémoire d'un collaborateur débordé.</p>
-          <div class="exm"><b>Exemple —</b> tableau des échéances avec alertes automatiques à J−60, J−30 et J−7.</div>
+          <!-- <div class="exm"><b>Exemple :</b> tableau des échéances avec alertes automatiques à J−60, J−30 et J−7.</div> -->
         </div>
+      </div>
+    </div>
+
+    <svg width="0" height="0" aria-hidden="true"><defs>
+      <linearGradient id="groute" gradientUnits="userSpaceOnUse" x1="30" y1="0" x2="30" y2="1000">
+        <stop offset="0" stop-color="#F8D299"/><stop offset=".5" stop-color="#F59E51"/><stop offset="1" stop-color="#804A8A"/>
+      </linearGradient>
+    </defs></svg>
+
+    <div class="route" id="route">
+      <svg class="spine" preserveAspectRatio="none" aria-hidden="true">
+        <line class="sp-bg" x1="30" y1="0" x2="30" y2="100%"/>
+        <line class="sp-fg" id="spFg" x1="30" y1="0" x2="30" y2="0"/>
+      </svg>
+      <div class="rstop">
+        <span class="dot"></span>
+        <div class="meta">Levier 01 · Croissance</div>
+        <h3>Absorber plus de mandats sans recruter</h3>
+        <p>Un gestionnaire libéré de 6 à 10 heures par semaine suit davantage de lots, mieux. À l'échelle du cabinet, c'est un recrutement évité ou retardé : 45 à 55 k€ par an.</p>
+        <!-- <div class="exm"><b>Exemple :</b> comptes-rendus de gestion générés automatiquement chaque mois, prêts à relire et envoyer.</div> -->
+        <div class="stat"><b>6–10 h</b><span>libérées / gestionnaire / semaine</span></div>
+      </div>
+      <div class="rstop">
+        <span class="dot"></span>
+        <div class="meta">Levier 02 · Recouvrement</div>
+        <h3>Encaisser les impayés plus vite</h3>
+        <p>Une relance qui part à J+3 plutôt qu'à J+30 change radicalement le taux de recouvrement amiable, sans mobiliser une seule heure de vos équipes.</p>
+        <!-- <div class="exm"><b>Exemple :</b> séquence graduée courriel → SMS → courrier, déclenchée et suivie automatiquement.</div> -->
+        <div class="stat"><b>J+3</b><span>première relance · au lieu de J+30</span></div>
+      </div>
+      <div class="rstop">
+        <span class="dot"></span>
+        <div class="meta">Levier 03 · Fidélisation</div>
+        <h3>Retenir vos propriétaires-bailleurs</h3>
+        <p>Un reporting régulier et impeccable est la première raison de rester. Un mandat perdu, c'est 5 à 15 k€ de revenus futurs envolés.</p>
+        <!-- <div class="exm"><b>Exemple :</b> point mensuel automatisé par propriétaire : loyers encaissés, travaux, échéances à venir.</div> -->
+        <div class="stat"><b>5–15 k€</b><span>préservés par mandat fidélisé</span></div>
+      </div>
+      <div class="rstop">
+        <span class="dot"></span>
+        <div class="meta">Levier 04 · Conformité</div>
+        <h3>Ne plus jamais rater une échéance</h3>
+        <p>Fins de mandats, diagnostics, obligations ALUR : tout est surveillé en continu, rien ne repose sur la mémoire d'un collaborateur débordé.</p>
+        <!-- <div class="exm"><b>Exemple :</b> tableau des échéances avec alertes automatiques à J−60, J−30 et J−7.</div> -->
+        <div class="stat"><b>0 oubli</b><span>mandats · diagnostics · ALUR</span></div>
       </div>
     </div>
   </div>
@@ -471,7 +549,7 @@ footer .right{text-align:right}
 <section class="methode" id="methode">
   <div class="wrap">
     <div class="shead rv">
-      <span class="tag"><b>02</b> — La méthode</span>
+      <span class="tag"><b>02</b> · La méthode</span>
       <span class="tag">Sans migration · sans rupture · sans formation lourde</span>
     </div>
     <h2 class="stitle rv">Un mois,<br><span class="dim">pas un trimestre.</span></h2>
@@ -496,15 +574,15 @@ footer .right{text-align:right}
         <div class="g-bar b3">Évolutions</div>
       </div>
       <div class="g-foot">
-        <span class="price">Compatible <b>ICS · Septeo · Even · LSC</b> — à côté de vos logiciels, jamais à leur place</span>
+        <span class="price">Compatible <b>ICS · Septeo · Even · LSC</b> · à côté de vos logiciels, jamais à leur place</span>
         <span class="price">Premiers résultats <b>dès la semaine 3</b></span>
       </div>
     </div>
 
     <div class="g-detail rv">
-      <p><span class="dk">01 · Diagnostic</span>45 minutes en visio pour cartographier vos processus chronophages : relances, quittancement, reporting, AG, échéances. Le rapport écrit vous appartient, que nous travaillions ensemble ensuite ou non.</p>
-      <p><span class="dk">02 · Mise en place</span>Conception et déploiement sur mesure des automatisations prioritaires — de 2 à 6 processus selon l'engagement. Vos équipes gardent leurs outils et leurs habitudes.</p>
-      <p><span class="dk">03 · Suivi</span>Maintenance, surveillance et améliorations continues : vos processus évoluent avec votre portefeuille, avec un interlocuteur unique qui connaît votre cabinet par cœur.</p>
+      <p><span class="dk">01 · Diagnostic</span>45 minutes en visio pour cartographier vos processus chronophages : relances, quittancement, reporting, AG, échéances. Je vous remets un rapport écrit sous 72 h : il vous appartient, que vous poursuiviez avec moi ou non.</p>
+      <p><span class="dk">02 · Mise en place</span>Vos automatisations prioritaires sont conçues et déployées sur mesure, de 2 à 6 processus selon l'engagement. Vos équipes gardent leurs outils et leurs habitudes : tout se branche à côté de l'existant.</p>
+      <p><span class="dk">03 · Suivi</span>Maintenance, surveillance et améliorations continues : vos processus évoluent avec votre portefeuille. Un seul interlocuteur : moi. Et je connais votre dossier par cœur.</p>
     </div>
   </div>
 </section>
@@ -513,7 +591,7 @@ footer .right{text-align:right}
 <section class="cible" id="cible">
   <div class="wrap">
     <div class="shead rv">
-      <span class="tag"><b>03</b> — Pour qui</span>
+      <span class="tag"><b>03</b> · Pour qui</span>
       <span class="tag">Du gérant solo au cabinet indépendant</span>
     </div>
     <h2 class="stitle rv">Toute la profession.<br><span class="dim">Une seule zone m'intéresse.</span></h2>
@@ -525,12 +603,12 @@ footer .right{text-align:right}
         <div class="sp-mark m1">
           <div class="ico"><i style="width:8px;height:16px"></i></div>
           <h3>Gérant solo<br>&lt; 500 lots</h3>
-          <p>Des automatisations ciblées — relances d'impayés et quittancement en priorité — pour grandir sans s'épuiser.</p>
+          <p>Des automatisations ciblées, relances d'impayés et quittancement en priorité, pour grandir sans s'épuiser.</p>
         </div>
         <div class="sp-mark m2">
           <div class="ico"><i style="width:9px;height:18px"></i><i style="width:11px;height:26px"></i><i style="width:9px;height:21px"></i></div>
           <h3>Indépendants · 5–15 collab. · 500–2 000 lots</h3>
-          <p>Gestion locative, syndic ou mixte — là où chaque heure de gestionnaire compte et où l'automatisation change la donne.</p>
+          <p>Gestion locative, syndic ou mixte : là où chaque heure de gestionnaire compte et où l'automatisation change la donne.</p>
         </div>
         <div class="sp-mark m3">
           <div class="ico"><i style="width:10px;height:18px"></i><i style="width:12px;height:28px"></i><i style="width:13px;height:36px"></i><i style="width:11px;height:24px"></i></div>
@@ -541,11 +619,11 @@ footer .right{text-align:right}
       <div class="sp-why">
         <div>
           <span class="wk">Pourquoi cette zone</span>
-          <p>Du gérant solo au cabinet de 15 collaborateurs, les tâches répétitives coûtent cher — jusqu'à <b>6 à 10 h par gestionnaire et par semaine</b> — et la structure reste assez agile pour déployer des automatisations en un mois, sans comité ni appel d'offres. Hors de cette zone : remplacement de logiciel métier et solutions miracles sans implication ne sont pas mon terrain — je préfère le dire avant qu'après.</p>
+          <p>Du gérant solo au cabinet de 15 collaborateurs, les tâches répétitives coûtent cher, jusqu'à <b>6 à 10 h par gestionnaire et par semaine</b> · et la structure reste assez agile pour déployer des automatisations en un mois, sans comité ni appel d'offres. Hors de cette zone : remplacement de logiciel métier et solutions miracles sans implication ne sont pas mon terrain : je préfère le dire avant qu'après.</p>
         </div>
         <div>
           <span class="wk">Et si vous êtes en bordure</span>
-          <p>Au-delà de 2 000 lots, vous avez souvent déjà des équipes dédiées — mais les frontières ont des exceptions. <b>Le diagnostic gratuit de 45 minutes</b> est justement fait pour trancher votre cas, rapport écrit à l'appui.</p>
+          <p>Au-delà de 2 000 lots, vous avez souvent déjà des équipes dédiées, mais les frontières ont des exceptions. <b>Le diagnostic gratuit de 45 minutes</b> est justement fait pour trancher votre cas, rapport écrit à l'appui.</p>
         </div>
       </div>
     </div>
@@ -556,22 +634,22 @@ footer .right{text-align:right}
 <section class="apropos" id="apropos">
   <div class="wrap">
     <div class="shead rv">
-      <span class="tag"><b>04</b> — À propos</span>
+      <span class="tag"><b>04</b> · À propos</span>
       <span class="tag">Un spécialiste de votre métier, pas une agence « IA » de plus</span>
     </div>
     <div class="grid" style="margin-top:clamp(20px,3vw,30px)">
       <div class="prose">
         <h2 class="stitle rv" style="margin-bottom:34px">Une niche.<br><span class="dim">Une obsession.</span></h2>
-        <p class="rv">Je suis entrepreneur et étudiant en réseaux et télécommunications (Sorbonne Paris Nord). J'ai déjà construit et fait tourner une première activité en ligne — cette agence est mon deuxième projet, et il est entièrement consacré à <span class="mk">un seul secteur : l'administration de biens</span>.</p>
-        <p class="rv dl1">Pourquoi cette niche ? Parce que c'est un métier exigeant, réglementé, où chaque heure de gestionnaire compte — et où les outils génériques échouent, faute de comprendre les réalités du terrain : mandats, AG, quittancement, ALUR.</p>
-        <p class="rv dl2"><b>Je joue la transparence :</b> l'agence est jeune, et vous ne trouverez ici ni faux témoignages ni chiffres gonflés. En contrepartie, vous bénéficiez d'un diagnostic gratuit sérieux, d'un engagement total sur vos premiers résultats, et d'un interlocuteur unique qui connaît votre dossier par cœur.</p>
+        <p class="rv">Je m'appelle Rida. Entrepreneur et étudiant en réseaux et télécommunications (Sorbonne Paris Nord), j'ai déjà construit et fait tourner une première activité en ligne. Celle-ci est la deuxième, et elle est entièrement consacrée à <span class="mk">une seule spécialité : l'automatisation des cabinets d'administration de biens</span>.</p>
+        <p class="rv dl1">Pourquoi cette niche ? Parce que c'est un métier exigeant, réglementé, où chaque heure de gestionnaire compte, et où les outils génériques échouent, faute de comprendre les réalités du terrain : mandats, AG, quittancement, ALUR.</p>
+        <p class="rv dl2"><b>Je joue la transparence :</b> l'activité est jeune, et vous ne trouverez ici ni faux témoignages ni chiffres gonflés. En contrepartie, vous avez affaire à moi du premier appel au dernier réglage : je m'occupe personnellement de votre dossier, et je m'engage à fond sur vos premiers résultats.</p>
         <div class="rv dl3" style="margin-top:34px">
           <a href="#contact" class="go">Discutons de votre cabinet <span class="o">→</span></a>
         </div>
       </div>
       <div class="pull rv dl1">
-        <p class="q">« Mon travail commence là où le temps de vos gestionnaires <em>se perd</em> — et s'arrête là où votre logiciel métier fait déjà bien le sien. »</p>
-        <p class="who">Le fondateur — Votre·Agence</p>
+        <p class="q">« Mon travail commence là où le temps de vos gestionnaires <em>se perd</em>, et s'arrête là où votre logiciel métier fait déjà bien le sien. »</p>
+        <p class="who">Rida · Spécialiste de l'automatisation · Administration de biens</p>
       </div>
     </div>
   </div>
@@ -582,7 +660,7 @@ footer .right{text-align:right}
   <canvas id="silk2" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="shead rv">
-      <span class="tag"><b>05</b> — Diagnostic</span>
+      <span class="tag"><b>05</b> · Diagnostic</span>
       <span class="tag">45 min en visio · rapport écrit sous 72 h · sans engagement</span>
     </div>
     <h2 class="big rv">Et si on regardait où votre cabinet <span class="hl-p">perd du temps ?</span></h2>
@@ -591,10 +669,11 @@ footer .right{text-align:right}
       <div>
         <p class="lead rv dl1">Réservez directement un créneau, ou laissez-moi un message : je reviens vers vous sous 24 h ouvrées avec une proposition de date.</p>
         <div class="rv dl2" style="margin-top:38px">
-          <!-- Remplacer par votre lien Calendly -->
-          <a href="https://calendly.com/votre-lien/diagnostic" target="_blank" rel="noopener" class="go">Choisir un créneau de 45 min <span class="o">→</span></a>
+          <!-- ⚠️ BLOQUANT AVANT MISE EN LIGNE : collez ici votre vrai lien Calendly -->
+          <a href="https://calendly.com/VOTRE-LIEN-CALENDLY" target="_blank" rel="noopener" class="go">Choisir un créneau de 45 min <span class="o">→</span></a>
         </div>
         <ul class="promesses rv dl3">
+          <li>Je m'occupe personnellement de votre dossier, de bout en bout</li>
           <li>Le rapport vous appartient, quoi qu'il arrive ensuite</li>
           <li>Aucune migration de logiciel, aucune rupture pour vos équipes</li>
           <li>Aucun engagement, aucune relance commerciale insistante</li>
@@ -604,9 +683,9 @@ footer .right{text-align:right}
         <div class="f-field"><input type="text" id="fn" placeholder=" " required><label for="fn">Votre nom</label></div>
         <div class="f-field"><input type="text" id="fc" placeholder=" "><label for="fc">Nom du cabinet</label></div>
         <div class="f-field"><input type="email" id="fe" placeholder=" " required><label for="fe">Adresse e-mail</label></div>
-        <div class="f-field"><textarea id="fm" rows="3" placeholder=" "></textarea><label for="fm">Votre situation — lots gérés, tâches qui pèsent…</label></div>
+        <div class="f-field"><textarea id="fm" rows="3" placeholder=" "></textarea><label for="fm">Votre situation, lots gérés, tâches qui pèsent…</label></div>
         <button type="submit" class="go f-send">Envoyer le message <span class="o">→</span></button>
-        <p class="rgpd">Vos données servent uniquement à vous recontacter. Elles ne sont ni partagées ni utilisées à d'autres fins. <a href="#">Politique de confidentialité</a>.</p>
+        <p class="rgpd">Vos données servent uniquement à vous recontacter. Elles ne sont ni partagées ni utilisées à d'autres fins. <a href="confidentialite.html">Politique de confidentialité</a>.</p>
       </form>
     </div>
   </div>
@@ -614,9 +693,9 @@ footer .right{text-align:right}
 
 <!-- ===================== FOOTER ===================== -->
 <footer>
-  <div><span class="flogo">VOTRE<i>·AGENCE</i></span><br>Administration de biens · France</div>
-  <div class="mid">© 2026 — Croissance des cabinets,<br>par l'automatisation des processus</div>
-  <div class="right"><a href="#">Mentions légales</a> · <a href="#">Confidentialité</a><br><a href="mailto:contact@votre-domaine.fr">contact@votre-domaine.fr</a></div>
+  <div><span class="flogo">RIDA<i>·</i></span><br>Spécialiste de l'automatisation · Administration de biens · France</div>
+  <div class="mid">© 2026 · Croissance des cabinets,<br>par l'automatisation des processus</div>
+  <div class="right"><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a><br><a href="mailto:rida.elghalb.pro@gmail.com">rida.elghalb.pro@gmail.com</a></div>
 </footer>
 
 <script>
@@ -631,7 +710,7 @@ var REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
     x=e.clientX;y=e.clientY;
     d.style.left=x+'px';d.style.top=y+'px';
     var el=document.elementFromPoint(x,y);
-    var dark=el&&(el.closest('.contact')||el.closest('footer')||el.closest('.mnav'));
+    var dark=el&&(el.closest('.contact')||el.closest('footer')||el.closest('.mnav')||el.closest('.methode'));
     d.classList.toggle('inv',!!dark);r.classList.toggle('inv',!!dark);
   });
   (function tick(){rx+=(x-rx)*.16;ry+=(y-ry)*.16;r.style.left=rx+'px';r.style.top=ry+'px';requestAnimationFrame(tick)})();
@@ -657,7 +736,7 @@ var io=new IntersectionObserver(function(es){
 },{threshold:.15,rootMargin:'0px 0px -40px 0px'});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
 
-/* ===================== LA SOIE — moteur partagé ===================== */
+/* ===================== LA SOIE, moteur partagé ===================== */
 function silk(hostId,canvasId,opts){
   var hero=document.getElementById(hostId);
   var cv=document.getElementById(canvasId),ctx=cv.getContext('2d');
@@ -736,7 +815,7 @@ silk('contact','silk2',{
   colO:function(a){return 'rgba(248,210,153,'+(a*.85)+')'}
 });
 
-/* ===================== scrollytelling leviers ===================== */
+/* ===================== scrollytelling leviers (desktop) ===================== */
 (function(){
   var blocks=[].slice.call(document.querySelectorAll('#story .sblock'));
   var nums=[].slice.call(document.querySelectorAll('.bignum'));
@@ -760,6 +839,7 @@ silk('contact','silk2',{
   var ticking=false;
   function update(){
     ticking=false;
+    if(innerWidth<=880)return; /* la timeline prend le relais sur mobile */
     var mid=innerHeight*.5,best=0,bd=Infinity;
     for(var i=0;i<blocks.length;i++){
       var r=blocks[i].getBoundingClientRect();
@@ -768,12 +848,48 @@ silk('contact','silk2',{
     }
     setActive(best);
   }
-  function onScroll(){
-    if(!ticking){ticking=true;requestAnimationFrame(update)}
-  }
+  function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(update)}}
   addEventListener('scroll',onScroll,{passive:true});
   addEventListener('resize',onScroll);
   update();
+})();
+
+/* ===================== timeline des leviers (mobile, fil dégradé au scroll) ===================== */
+(function(){
+  var route=document.getElementById('route'),fg=document.getElementById('spFg');
+  if(!route)return;
+  var grad=document.getElementById('groute');
+  var stops=[].slice.call(route.querySelectorAll('.rstop'));
+  var cur=0,target=0,raf=null;
+  function sync(){
+    /* le dégradé s'étire sur toute la hauteur réelle de la timeline */
+    grad.setAttribute('y2',route.offsetHeight);
+  }
+  function measure(){
+    var r=route.getBoundingClientRect();
+    var vh=innerHeight;
+    var total=r.height-vh*.3;
+    var done=Math.min(Math.max((vh*.72-r.top)/(total||1),0),1);
+    target=done*route.offsetHeight;
+  }
+  function frame(){
+    /* interpolation douce : la couleur "coule" vers sa position */
+    cur+=(target-cur)*.12;
+    if(Math.abs(target-cur)<.5)cur=target;
+    fg.setAttribute('y2',Math.max(cur,0));
+    stops.forEach(function(st){
+      st.classList.toggle('passed',cur>=st.offsetTop+10);
+    });
+    if(cur!==target){raf=requestAnimationFrame(frame)}
+    else raf=null;
+  }
+  function onScroll(){
+    measure();
+    if(!raf)raf=requestAnimationFrame(frame);
+  }
+  addEventListener('scroll',onScroll,{passive:true});
+  addEventListener('resize',function(){sync();onScroll()});
+  sync();onScroll();
 })();
 
 /* ===================== formulaire ===================== */
@@ -784,7 +900,7 @@ document.getElementById('cform').addEventListener('submit',function(e){
     [n,em].forEach(function(f){if(!f.value.trim()||f.validity.typeMismatch)f.style.borderColor='#F35F4F'});
     return;
   }
-  this.innerHTML='<p class="merci">Merci — je reviens vers vous sous 24 h ouvrées.</p><p class="rgpd" style="margin-top:14px">Pensez à vérifier vos indésirables si vous n\'avez pas de réponse.</p>';
+  this.innerHTML='<p class="merci">Merci, je reviens vers vous sous 24 h ouvrées.</p><p class="rgpd" style="margin-top:14px">Pensez à vérifier vos indésirables si vous n\'avez pas de réponse.</p>';
 });
 </script>
 </body>
